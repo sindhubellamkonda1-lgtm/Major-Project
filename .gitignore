@@ -1,0 +1,25 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# Cache
+.ipynb_checkpoints/
+.pytest_cache/
+
+# IDE
+.vscode/
+
+# Logs
+*.log

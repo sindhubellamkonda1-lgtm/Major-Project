@@ -1,0 +1,133 @@
+{
+  "rated_kwh": 3352.2108498899997,
+  "rated_percentile": 85,
+  "param_set": "typical",
+  "params": {
+    "paper": {
+      "R": 5.0,
+      "dTO_R": 35.0,
+      "dH_R": 15.0,
+      "tau_TO": 200.0,
+      "tau_W": 7.0,
+      "n": 0.8,
+      "m": 0.8
+    },
+    "typical": {
+      "R": 5.0,
+      "dTO_R": 55.0,
+      "dH_R": 25.0,
+      "tau_TO": 180.0,
+      "tau_W": 7.0,
+      "n": 0.8,
+      "m": 0.8
+    }
+  },
+  "summary": {
+    "paper": {
+      "peak_hot_spot": 67.6029848744419,
+      "hours_above_110": 0,
+      "hours_above_200": 0,
+      "peak_faa": 0.00763469162677487,
+      "feqa": 0.00042577945454740985,
+      "lol_pct": 0.0006869241866698212
+    },
+    "typical": {
+      "peak_hot_spot": 104.55223459534318,
+      "hours_above_110": 0,
+      "hours_above_200": 0,
+      "peak_faa": 0.5682970057428678,
+      "feqa": 0.018263527857732997,
+      "lol_pct": 0.029465158277142568
+    }
+  },
+  "sensitivity": [
+    {
+      "percentile": 60,
+      "rated_kwh": 2470.36939978,
+      "peak_K": 1.659528328340327,
+      "peak_hot_spot": 159.73207431381005,
+      "hours_above_110": 644,
+      "hours_above_200": 0,
+      "peak_faa": 90.10808957289561,
+      "feqa": 1.841332695245172,
+      "lol_pct": 2.9706834149955443
+    },
+    {
+      "percentile": 70,
+      "rated_kwh": 2721.6382995599997,
+      "peak_K": 1.5063162511575399,
+      "peak_hot_spot": 139.17971166363003,
+      "hours_above_110": 345,
+      "hours_above_200": 0,
+      "peak_faa": 16.000144819051105,
+      "feqa": 0.3699607263931424,
+      "lol_pct": 0.5968699719142698
+    },
+    {
+      "percentile": 75,
+      "rated_kwh": 2929.1539995499998,
+      "peak_K": 1.3996013869635469,
+      "peak_hot_spot": 125.60905675976072,
+      "hours_above_110": 58,
+      "hours_above_200": 0,
+      "peak_faa": 4.634993978164328,
+      "feqa": 0.11925401031821535,
+      "lol_pct": 0.19239646998005408
+    },
+    {
+      "percentile": 80,
+      "rated_kwh": 3151.3307998,
+      "peak_K": 1.3009259455275801,
+      "peak_hot_spot": 113.62481581468433,
+      "hours_above_110": 4,
+      "hours_above_200": 0,
+      "peak_faa": 1.4436695759425626,
+      "feqa": 0.041735648643421705,
+      "lol_pct": 0.06733351314472034
+    },
+    {
+      "percentile": 85,
+      "rated_kwh": 3352.2108498899997,
+      "peak_K": 1.22296841815142,
+      "peak_hot_spot": 104.55223459534318,
+      "hours_above_110": 0,
+      "hours_above_200": 0,
+      "peak_faa": 0.5682970057428678,
+      "feqa": 0.018263527857732997,
+      "lol_pct": 0.029465158277142568
+    },
+    {
+      "percentile": 90,
+      "rated_kwh": 3526.6230002800003,
+      "peak_K": 1.1624854712495507,
+      "peak_hot_spot": 97.76067210948199,
+      "hours_above_110": 0,
+      "hours_above_200": 0,
+      "peak_faa": 0.274480633580214,
+      "feqa": 0.009666406950216373,
+      "lol_pct": 0.015595136546349081
+    },
+    {
+      "percentile": 95,
+      "rated_kwh": 3697.503900199999,
+      "peak_K": 1.1087609671427932,
+      "peak_hot_spot": 91.91374856996715,
+      "hours_above_110": 0,
+      "hours_above_200": 0,
+      "peak_faa": 0.14354409325735376,
+      "feqa": 0.005524976289149078,
+      "lol_pct": 0.008913628413160513
+    }
+  ],
+  "forecast_vs_actual": {
+    "hours": 412,
+    "peak_hot_spot_actual": 95.23286291775591,
+    "peak_hot_spot_forecast": 97.64672314617651,
+    "hot_spot_mae_c": 1.7667385092331798,
+    "hot_spot_max_abs_err_c": 9.661375448281241,
+    "lol_pct_actual": 0.0028692384975279274,
+    "lol_pct_forecast": 0.0032173693167809993,
+    "feqa_actual": 0.01253550799890842,
+    "feqa_forecast": 0.014056467888849029
+  }
+}
